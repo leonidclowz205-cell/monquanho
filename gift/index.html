@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Món quà cảm xúc dành tặng người phụ nữ tuyệt vời trong vòng tuần hoàn của tình yêu thương.">
+    <title>Vòng Tuần Hoàn Của Tình Yêu Thương</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="stardust" aria-hidden="true"></canvas>
+    <div class="noise-layer" aria-hidden="true"></div>
+    <div class="glow glow-left" aria-hidden="true"></div>
+    <div class="glow glow-right" aria-hidden="true"></div>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="audio/Beautiful In White.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="experience-shell">
+        <header class="experience-topbar">
+            <div class="signature">
+                <span class="signature-label">Món quà nhỏ từ em</span>
+                <span class="signature-line"></span>
+            </div>
+            <div class="progress-dots" aria-label="Tiến trình cảm xúc">
+                <span class="progress-dot is-active" data-dot="apology"></span>
+                <span class="progress-dot" data-dot="forgiveness"></span>
+                <span class="progress-dot" data-dot="intro"></span>
+                <span class="progress-dot" data-dot="daughter"></span>
+                <span class="progress-dot" data-dot="mother"></span>
+                <span class="progress-dot" data-dot="celebration"></span>
+            </div>
+        </header>
+
+        <section class="screen active" id="apology" data-screen="apology">
+            <div class="screen-panel screen-panel--narrow">
+                <p class="eyebrow">Lời xin lỗi đầu tiên</p>
+                <h1 class="title title--hero">Em xin lỗi chị.</h1>
+                <div class="message-stack">
+                    <p class="message-line">Em biết đã có lúc mình làm chị buồn, làm chị tổn thương, và để lại trong tim chị những khoảng lặng không đáng có.</p>
+                    <p class="message-line">Có những điều không thể chỉ dùng một câu xin lỗi là bù đắp đủ, nhưng em vẫn muốn bắt đầu bằng tất cả sự chân thành của mình.</p>
+                    <p class="message-line">Nếu chị cho phép, em muốn kể tiếp bằng một món quà nhỏ này.</p>
+                </div>
+                <button class="cta-button" type="button" data-action="goto" data-target="forgiveness">
+                    <span>Cho em một cơ hội nói tiếp</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="screen" id="forgiveness" data-screen="forgiveness">
+            <div class="screen-panel">
+                <p class="eyebrow">Một câu hỏi từ tận đáy lòng</p>
+                <h2 class="title">Bạn có chấp nhận tha thứ cho em không?</h2>
+                <p class="support-text">Dù chị chọn cách nào, món quà này vẫn được dành trọn để nâng niu trái tim chị.</p>
+                <div class="choice-grid">
+                    <button class="choice-button choice-button--solid" type="button" data-choice="yes" data-response="Cảm ơn chị vì đã mở lòng với em..." data-next="intro">
+                        Có
+                    </button>
+                    <button class="choice-button choice-button--ghost" type="button" data-choice="no" data-response="Em biết trái tim chị luôn dịu dàng như thế..." data-next="intro">
+                        Không được
+                    </button>
+                </div>
+                <p class="micro-copy">Chạm vào một lựa chọn để mở tiếp hành trình yêu thương.</p>
+            </div>
+        </section>
+
+        <section class="screen" id="intro" data-screen="intro">
+            <div class="screen-panel screen-panel--narrow">
+                <p class="eyebrow">Vòng tuần hoàn của tình yêu thương</p>
+                <h2 class="title">Có một người phụ nữ tuyệt vời...</h2>
+                <p class="message-block">Vừa là đứa trẻ bé bỏng của mẹ, vừa là cả bầu trời bình yên của con trai.</p>
+                <p class="support-text">Chị nhớ bật âm thanh nhé, để bản nhạc này ôm lấy từng khoảnh khắc thật dịu dàng.</p>
+                <button class="cta-button cta-button--gift" type="button" data-action="start-gift">
+                    <span>Mở món quà 🎁</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="screen" id="daughter" data-screen="daughter">
+            <div class="screen-panel screen-panel--photo">
+                <figure class="photo-frame photo-frame--round">
+                    <img
+                        src="img/anh_voi_me.jpg"
+                        data-fallback="img/mother.png"
+                        alt="Khoảnh khắc cô ấy ở bên mẹ"
+                        class="memory-photo"
+                    >
+                    <div class="photo-fallback" aria-hidden="true">
+                        <span>Hãy thêm ảnh `img/anh_voi_me.jpg` để món quà trọn vẹn hơn.</span>
+                    </div>
+                </figure>
+                <div class="text-column">
+                    <p class="eyebrow">Nguồn cội dịu dàng</p>
+                    <h2 class="title">Đứa trẻ bé bỏng của mẹ</h2>
+                    <p class="message-block">Bên lòng mẹ, cô ấy mãi là cô công chúa nhỏ được bao bọc, chở che. Cảm ơn tình yêu vĩ đại của mẹ đã nuôi dưỡng nên một tâm hồn thật dịu dàng...</p>
+                    <p class="support-text">Dù cuộc đời có bao nhiêu giông gió, cô ấy vẫn luôn có một bến đỗ bình yên để được yếu đuối, được yêu thương, được trở về.</p>
+                    <button class="nav-button" type="button" data-action="goto" data-target="mother">Tiếp tục hành trình ➔</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="screen" id="mother" data-screen="mother">
+            <div class="screen-panel screen-panel--photo reverse">
+                <figure class="photo-frame photo-frame--arch">
+                    <img
+                        src="img/son1.jpg"
+                        data-rotation="img/son1.jpg|img/son2 (1).jpg"
+                        alt="Khoảnh khắc cô ấy ở bên con trai"
+                        class="memory-photo"
+                    >
+                    <div class="photo-fallback" aria-hidden="true">
+                        <span>Thêm đủ ảnh `img/son1.jpg` và `img/son2 (1).jpg` để kể tiếp hành trình của hai mẹ con.</span>
+                    </div>
+                </figure>
+                <div class="text-column">
+                    <p class="eyebrow">Hiện tại thiêng liêng</p>
+                    <h2 class="title">Người mẹ tuyệt vời của con trai</h2>
+                    <p class="message-block">Làm một người con ngoan đã khó, làm một người mẹ đơn độc nuôi dưỡng một cậu con trai vững vàng lại càng cần nhiều bản lĩnh hơn.</p>
+                    <p class="support-text">Ở chị có sự kiên định của một người bảo vệ và sự ấm áp của một người phụ nữ tràn đầy tình yêu thương. Chị không cần một chiếc vương miện nào cả, bởi vì nụ cười của con trai chính là hào quang tuyệt vời nhất dành cho sự mạnh mẽ của chị.</p>
+                    <button class="nav-button" type="button" data-action="goto" data-target="celebration">Lời chúc ý nghĩa ➔</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="screen" id="celebration" data-screen="celebration">
+            <div class="screen-panel screen-panel--narrow celebration-panel">
+                <p class="eyebrow">Lời chúc từ em</p>
+                <h2 class="title title--celebration">Chúc Chị Luôn Hạnh Phúc!</h2>
+                <p class="message-block">Mong chị luôn giữ mãi nụ cười tỏa nắng này. Dù ở vai trò là người con hay người mẹ, chị vẫn luôn là người phụ nữ tuyệt vời và đáng trân trọng nhất.</p>
+                <p class="message-block">Chúc gia đình mình luôn tràn ngập tiếng cười, bình an và những cái ôm thật ấm áp qua từng ngày.</p>
+                <button class="nav-button nav-button--replay" type="button" data-action="replay">Xem lại từ đầu ↺</button>
+            </div>
+        </section>
+    </main>
+
+    <div class="response-overlay" id="response-overlay" aria-live="polite" aria-hidden="true">
+        <div class="response-card">
+            <p class="response-label">Lời hồi đáp</p>
+            <p class="response-text" id="response-text"></p>
+        </div>
+    </div>
+
+    <div class="music-toast" id="music-toast" aria-live="polite"></div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
